@@ -1,0 +1,71 @@
+/* General Page Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* The Main Container - This fixes the "congestion" */
+.resume-container {
+    background-color: #fff;
+    max-width: 800px;
+    /* Limits width for better readability */
+    width: 100%;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* Header & Contact Info */
+h1 {
+    margin-bottom: 5px;
+    color: #2c3e50;
+    font-size: 2.5rem;
+}
+
+.contact-info {
+    margin-bottom: 25px;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 15px;
+}
+
+.contact-info p {
+    margin: 5px 0;
+    font-size: 1.1rem;
+}
+
+/* Section Headings */
+h2 {
+    color: #2980b9;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+    margin-top: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 1.3rem;
+}
+
+/* Links */
+a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Skills List Styling */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
